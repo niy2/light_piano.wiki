@@ -1,6 +1,6 @@
 The project contains two models: Free Play Model and Study Model
 
-### Free Play Model
+## Free Play Model
 
 This is the first model I built, and comes from the original idea. Five light sensors and a button is used to generate ten tones through a buzzer.
 
@@ -8,4 +8,8 @@ Once a light sensor is covered or touched, its resistance can change significant
 
 #### existing problem
 
-There is no chord in this piano, which means, you can't play two tones at the same time. Because there is only one
+There is no chord in this piano, which means, you can't play two tones at the same time. Because there is only one buzzer.
+
+## Teaching Model
+
+After built the last model, I was very excited about getting a new toy. However,
