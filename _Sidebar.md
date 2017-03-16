@@ -3,7 +3,7 @@
 * [[Two Models: general]]
 
 **Hardware**
-* [[Photoresistance]]
+* [[Photoresistor]]
 * [[Buzzer]]
 
 **Code**
