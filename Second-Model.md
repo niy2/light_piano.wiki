@@ -4,10 +4,10 @@
 I built this part in to a function, which can be called continuously from the main body. 
 
 1. list the notes of the melody.
-````
+```Ruby
 int notes[]={3,5,9,8,5,4,3,3,3,4,5,6,5,3,5,9,8,5,4,3,5,5,6,7,8,8};
 //tones of Edelweiss
-````
+```
 2. create a variable "progress" to keep in the same page with main loop. While the program stays waiting uses' input, we need to make sure system still remember what was the last input 😂 . 
 ````
 int progress=0;
