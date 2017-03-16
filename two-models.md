@@ -10,6 +10,9 @@ Once a light sensor is covered or touched, its resistance can change significant
 
 There is no chord in this piano, which means, you can't play two tones at the same time. Because there is only one buzzer.
 
-## Teaching Model
+## Learning Model
 
-After built the last model, I was very excited about getting a new toy. However,
+After built the last model, I was very excited about getting a new toy. However, for people who can't play piano like me, won't able to play anything. Then I developed this "learning model". In this model, users can choose a melody to learn. After a melody is chosen, six leds will light up in certain sequence, indicating which light sensor is used for each tone. After user make a correct tone, next led will light up for next one.
+
+For example, if user want to learn "Edelweiss". The first several tones are "3,5,2*,1*,5,4", For the starter, third led light up, suggesting users to press third sensor. After they've done that, third led turned off and fifth one turned on, and so forth.
+
