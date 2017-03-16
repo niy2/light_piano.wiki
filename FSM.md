@@ -7,7 +7,7 @@ FSM stands for finite-state machine, which is an abstract machine that can be in
 After list all stuff I need to do by order, a states diagram was formed.
 All states are listed as "t" or "s", stands for whether it's transitional (run only once), or it's stable (stays for a while waiting for next command)
 
-a. ask user to choose a model (t):arrow_down:  |.                               |.
+a. ask user to choose a model (t):arrow_down:  |                               |
 ----------------------------------|------------------------------------|------------------------
 b. waiting for users' input (s)      1::arrow_down:      2::arrow_lower_right:|                              |
 c. entering free play model (t) :arrow_down:   |d. entering learning (t):arrow_down:|
