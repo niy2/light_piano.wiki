@@ -7,9 +7,9 @@
 * [[Buzzer]]
 
 **Code**
-* [[First model]]
-* [[Second Model]]
 * [[FSM]]
+* [[First model: free play]]
+* [[Second Model: learning]]
 
 **Final product**
 * [[The circuit]]
