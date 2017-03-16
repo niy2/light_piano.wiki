@@ -10,7 +10,9 @@ The goal of this model is just get those sensors and the buzzer work, and the bu
 262 here is the frequency of C4, or "do". The code above makes a buzzer generate "do". The "buzzerPin" can be any number connect to the buzzer.
 
 use:
-    noTone(buzzerPin);
+````
+noTone(buzzerPin);
+````
 to stop playing.
 
 ## How dose the buzzer response to the sensors?
