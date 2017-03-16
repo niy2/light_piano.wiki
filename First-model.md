@@ -6,4 +6,6 @@ The goal of this model is just get those sensors and the buzzer work, and the bu
 
 ## How to make sounds?
 
+    tone(buzzerPin,scale[6]);
+
 ## How dose the buzzer response to the sensors?
