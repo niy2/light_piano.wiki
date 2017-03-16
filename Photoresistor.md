@@ -6,12 +6,12 @@ Its response speed usually around 10 milliseconds, fast enough for a piano.
 
 ![](http://wx4.sinaimg.cn/mw690/0060qWorgy1fdoklfiw74j311k0s6tuo.jpg)
 
-connect one side of the sensor with ground and the other between a 300Ω resistor and analog pin. The analog pin could read the voltage drop. If light intensity decrease, the value increase. Set a threshold value based on the environment.
+Connect one side of the sensor with ground and the other between a 300Ω resistor and analog pin. The analog pin could read the voltage drop. If light intensity decrease, the value increase. Set a threshold value based on the environment.
 ````
 const int th=1000; //this value needs to be revised to adjust actual circumstances. 
 ````
 
-compare the analog pin reading value with the threshold.
+Compare the analog pin reading value with the threshold.
 
 ```ruby
 float l0=analogRead(A0);
