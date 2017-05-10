@@ -10,6 +10,8 @@
 * [[FSM]]
 * [[First model: free play]]
 * [[Second Model: learning]]
+* [[Third Model: game]]
+* [[Interrupt: White Keys]]
 
 **Final product**
 * [[The circuit]]
