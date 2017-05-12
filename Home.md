@@ -13,4 +13,4 @@ Just a fun toy to play with! I never learned play piano before, yet recently I a
 Also, I was not satisfied with building just an ordinary piano, I tried to build a piano without pressing keys. So, I built this piano controlled by light sensors.
 
 ### If you are interested in owning a piano of your own, follow my instructions and get started right now!
-*click [here](<iframe width="854" height="480" src="https://www.youtube.com/embed/B5MIKZPkx6A" frameborder="0" allowfullscreen></iframe>) to see the video of how it works!
+*click [here](https://www.youtube.com/embed/B5MIKZPkx6A) to see the video of how it works!
