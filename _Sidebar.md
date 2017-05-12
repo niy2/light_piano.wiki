@@ -1,6 +1,6 @@
 **Intro**
 * [[Home]]
-* [[Third Models: general]]
+* [[Three Models: general]]
 
 **Hardware**
 * [[Photoresistor]]
