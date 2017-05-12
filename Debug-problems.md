@@ -64,3 +64,25 @@ if (progress==26)
 ````
 Not a very decent way, but efficient in a short term.
 For the long term, I will add beats to every notes, which can solve a bunch of problems at the same time.  
+
+### Interrupt
+
+````
+EIMSK |= _BV(INT0); // enable INT 0
+EICRA &= ~_BV(ISC01); // interrupt when detect pin state changes. 
+EICRA |= _BV(ISC00);
+````
+code above detect pin state changes and interrupt the loop into the function below.
+````
+ISR(INT0_vect) {
+num = whiteKey();
+ noInterrup();
+}
+
+void whiteKey()
+{
+  whichScale=!whichScale;
+  Serial.print(whichScale);
+  Serial.println(F("What??? You think you are the WhiteKey King?"));
+}
+````
